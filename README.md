@@ -4,7 +4,7 @@ An interactive React + TypeScript app that visualizes relationships between Star
 
 🚀 Features
 
-Fetches data from the public StarNavi Star Wars API
+Fetches data from a Star Wars API (https://sw-api.starnavi.io)
 
 Infinite scroll list of heroes
 
